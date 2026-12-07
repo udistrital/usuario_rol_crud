@@ -23,7 +23,9 @@ func init() {
 		),
 
 		beego.NSNamespace("/usuarios",
-			beego.NSRouter("/:documento/periodos", &controllers.UsuarioController{}, "get:GetPeriodosByDocumento"),
+			// Ruta estática registrada antes del NSInclude para que /usuarios/periodos/:documento
+			// tenga prioridad sobre la ruta dinámica /usuarios/:id y no sea capturada por ella.
+			beego.NSRouter("/periodos/:documento", &controllers.UsuarioController{}, "get:GetPeriodosByDocumento"),
 			beego.NSInclude(
 				&controllers.UsuarioController{},
 			),

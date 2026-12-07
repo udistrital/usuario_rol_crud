@@ -118,7 +118,7 @@ func init() {
 	beego.GlobalControllerRouter["github.com/udistrital/usuario_rol_crud/controllers:UsuarioController"] = append(beego.GlobalControllerRouter["github.com/udistrital/usuario_rol_crud/controllers:UsuarioController"],
 		beego.ControllerComments{
 			Method:           "GetPeriodosByDocumento",
-			Router:           "/:documento/periodos",
+			Router:           "/periodos/:documento",
 			AllowHTTPMethods: []string{"get"},
 			MethodParams:     param.Make(),
 			Filters:          nil,

@@ -91,7 +91,7 @@ func (c *UsuarioController) GetOne() {
 // @Param	offset	query	string	false	"Start position of result set. Must be an integer"
 // @Success 200 {object} models.Usuario
 // @Failure 403 :id is empty
-// @router /:documento/periodos [get]
+// @router /periodos/:documento [get]
 func (c *UsuarioController) GetPeriodosByDocumento() {
 	documento := c.Ctx.Input.Param(":documento")
 	var fields []string
