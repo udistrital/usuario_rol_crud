@@ -15,7 +15,7 @@
     },
     "basePath": "/v1",
     "paths": {
-        "/periodos-rol-usuarios/": {
+        "/periodos-rol-usuarios": {
             "get": {
                 "tags": [
                     "periodos-rol-usuarios"
@@ -194,7 +194,7 @@
                 }
             }
         },
-        "/roles/": {
+        "/roles": {
             "get": {
                 "tags": [
                     "roles"
@@ -367,7 +367,7 @@
                 }
             }
         },
-        "/usuarios/": {
+        "/usuarios": {
             "get": {
                 "tags": [
                     "usuarios"
@@ -451,7 +451,7 @@
                 }
             }
         },
-        "/usuarios/{documento}/periodos": {
+        "/usuarios/periodos/{documento}": {
             "get": {
                 "tags": [
                     "usuarios"

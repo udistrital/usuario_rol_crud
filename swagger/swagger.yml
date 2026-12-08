@@ -11,7 +11,7 @@ info:
     url: http://www.apache.org/licenses/LICENSE-2.0.html
 basePath: /v1
 paths:
-  /periodos-rol-usuarios/:
+  /periodos-rol-usuarios:
     get:
       tags:
       - periodos-rol-usuarios
@@ -129,7 +129,7 @@ paths:
           description: '{string} delete success!'
         "403":
           description: id is empty
-  /roles/:
+  /roles:
     get:
       tags:
       - roles
@@ -243,7 +243,7 @@ paths:
           description: '{string} delete success!'
         "403":
           description: id is empty
-  /usuarios/:
+  /usuarios:
     get:
       tags:
       - usuarios
@@ -298,7 +298,7 @@ paths:
           description: '{int} models.Usuario'
         "403":
           description: body is empty
-  /usuarios/{documento}/periodos:
+  /usuarios/periodos/{documento}:
     get:
       tags:
       - usuarios
